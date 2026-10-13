@@ -1,6 +1,13 @@
-- 👋 Hi, I’m Harpreet
-- 👀 I’m interested in coding, DIY and automations.
-- 📫 How to reach me ...  email hskundhal@gmail.com
+# Harpreet Singh — Senior / Lead Data Engineer
+
+18+ years building data platforms and pipelines. Currently Senior Software Engineer — Golang, Kafka/Redpanda, Spark, Flink, Python, Scala, SQL on AWS.
+
+**Stack:** Golang · Kafka/Redpanda · Spark · Flink · Python · Scala · SQL · AWS · Kubernetes · OpenSearch · Druid · Grafana/Prometheus
+
+**Previously:** Data Engineer II — AWS · Paytm
+
+📫 Open to remote Senior / Lead Data Engineer roles (US / Canada)
+How to reach me ...  email hskundhal@gmail.com
 
 <!---
 hskundhal/hskundhal is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
