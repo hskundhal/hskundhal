@@ -1,4 +1,4 @@
-# Harpreet Singh — Senior / Lead Data Engineer
+# Harpreet Singh — Lead Engineer
 
 18+ years building data platforms and pipelines. Currently Senior Software Engineer — Golang, Kafka/Redpanda, Spark, Flink, Python, Scala, SQL on AWS.
 
